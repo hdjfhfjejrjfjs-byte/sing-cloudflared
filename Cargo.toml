@@ -1,0 +1,46 @@
+[package]
+name = "sing-cloudflared"
+version = "0.1.4"
+edition = "2024"
+license = "Apache-2.0"
+description = "Pure-Rust Tokio async Cloudflare Tunnel (Argo Tunnel) client and service for sing-box"
+
+[dependencies]
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+sing-quic = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing-quic.git", branch = "dev" }
+async-trait = "0.1"
+base64 = "0.22"
+bytes = "1"
+capnp = "0.20"
+capnp-rpc = "0.20"
+futures = "0.3"
+h2 = "0.4"
+http = "1"
+http-body-util = "0.1"
+hyper = { version = "1", features = ["client", "server", "http1", "http2"] }
+hyper-util = { version = "0.1", features = ["tokio", "http1", "http2"] }
+idna = "1"
+p256 = { version = "0.13", features = ["ecdsa"] }
+parking_lot = "0.12"
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+rand = "0.8"
+regex = "1"
+rsa = { version = "0.9", features = ["sha2"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pemfile = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+sha1 = "0.10"
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1.43", features = ["full"] }
+tokio-rustls = "0.26"
+tokio-tungstenite = "0.26"
+tokio-util = { version = "0.7", features = ["compat"] }
+tracing = "0.1"
+url = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+webpki-roots = "1.0"
+
+[dev-dependencies]
+rcgen = "0.13"
