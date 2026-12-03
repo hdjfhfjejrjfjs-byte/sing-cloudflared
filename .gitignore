@@ -6,3 +6,9 @@
 
 /target/
 Cargo.lock
+
+# Standardized OS & build hygiene
+._*
+/archive/
+*.swp
+.idea/
